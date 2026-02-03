@@ -79,7 +79,7 @@ public class SeleniumCaseStudyForWebDrivers {
 	}
 	
 	@Test(priority=0)
-	public void firefoxTest() {
+	public void EdgeTest() {
 		EdgeDriver driver = new EdgeDriver();
 		driver = new EdgeDriver();
 		driver.get(EdgeURL);
